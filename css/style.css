@@ -5,8 +5,16 @@ body {
     font-family: "Noto Sans JP", sans-serif;
 }
 
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
 h1 {
     font-family: "Klee One", serif;
+    display: flex;
+    flex-direction: column;
 }
 
 .shop-name-fr {
