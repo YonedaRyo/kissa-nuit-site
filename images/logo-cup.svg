@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" width="200" height="190">
+  <!-- ソーサー（受け皿） -->
+  <path d="M14 140 L14 147 A86 25 0 0 0 186 147 L186 140" fill="#F7F1E6" stroke="#1F2547" stroke-width="3.5" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="140" rx="86" ry="25" fill="#F7F1E6" stroke="#1F2547" stroke-width="3.5"/>
+  <ellipse cx="100" cy="140" rx="76" ry="20" fill="none" stroke="#D9A441" stroke-width="1.5"/>
+  <!-- 取っ手 -->
+  <path d="M154 88 C180 88 180 124 154 124" fill="none" stroke="#1F2547" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- カップ -->
+  <path d="M46 70 L46 136 A54 16 0 0 0 154 136 L154 70" fill="#F7F1E6" stroke="#1F2547" stroke-width="4.5" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="70" rx="54" ry="16" fill="#F7F1E6" stroke="#1F2547" stroke-width="4.5"/>
+  <!-- コーヒーと、映った三日月 -->
+  <ellipse cx="100" cy="72" rx="45" ry="11" fill="#1F2547"/>
+  <ellipse cx="96" cy="72" rx="15" ry="7.5" fill="#D9A441"/>
+  <ellipse cx="103" cy="69" rx="13" ry="6.5" fill="#1F2547"/>
+</svg>
